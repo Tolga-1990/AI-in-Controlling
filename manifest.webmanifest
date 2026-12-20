@@ -1,7 +1,7 @@
 {
  "name": "CAS Prüfungstrainer",
  "short_name": "CAS Trainer",
- "description": "419 Multiple-Choice-Fragen zum CAS AI & Advanced Analytics in Controlling (HWZ)",
+ "description": "417 Multiple-Choice-Fragen zum CAS AI & Advanced Analytics in Controlling (HWZ)",
  "lang": "de-CH",
  "start_url": "./",
  "scope": "./",
